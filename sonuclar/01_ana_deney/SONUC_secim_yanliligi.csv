@@ -1,0 +1,16 @@
+﻿Dataset,Aile,Model_val,On_isleme_val,Test_F1_val,Model_test,On_isleme_test,Test_F1_test,Secim_yanliligi,Ayni_model,_MUHUR
+TRT-11,Transformer,BERTurk,S1-Temel,0.7946,BERTurk,S1-Temel,0.7946,0.0,True,0e84b021a65f
+TRT-11,Hibrit (BERT+SVC),BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.7912,BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.7912,0.0,True,0e84b021a65f
+TRT-11,Klasik ML,LogReg,S1-Temel,0.7747,LogReg,S1-Temel,0.7747,0.0,True,0e84b021a65f
+TRT-11,Derin Ağ,FastText+BiGRU,S3-Zeyrek,0.7718,Word2Vec+BiGRU,S1-Temel,0.7818,0.01,False,0e84b021a65f
+TRT-11,Derin Ağ (Pretrained FT),FastText-Pretrained+CNN,S1-Temel,0.7663,FastText-Pretrained+CNN,S1-Temel,0.7663,0.0,True,0e84b021a65f
+TTC-3600,Hibrit (BERT+SVC),BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.9528,BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.9528,0.0,True,0e84b021a65f
+TTC-3600,Transformer,XLM-RoBERTa,S1-Temel,0.9486,BERTurk,S1-Temel,0.9583,0.0097,False,0e84b021a65f
+TTC-3600,Klasik ML,LinSVC,S2-Snowball,0.9443,LinSVC,S1-Temel,0.95,0.0057,False,0e84b021a65f
+TTC-3600,Derin Ağ,Word2Vec+BiGRU,S3-Zeyrek,0.9433,Word2Vec+BiGRU,S3-Zeyrek,0.9433,0.0,True,0e84b021a65f
+TTC-3600,Derin Ağ (Pretrained FT),FastText-Pretrained+BiGRU,S3-Zeyrek,0.932,FastText-Pretrained+GRU,S3-Zeyrek,0.9358,0.0038,False,0e84b021a65f
+TTC-4900,Transformer,BERTurk,S1-Temel,0.9355,BERTurk,S1-Temel,0.9355,0.0,True,0e84b021a65f
+TTC-4900,Hibrit (BERT+SVC),BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.9326,BERTurk-CLS(ince ayar)+LinSVC,S1-Temel,0.9326,0.0,True,0e84b021a65f
+TTC-4900,Klasik ML,LinSVC,S2-Snowball,0.9229,LinSVC,S1-Temel,0.9252,0.0023,False,0e84b021a65f
+TTC-4900,Derin Ağ (Pretrained FT),FastText-Pretrained+CNN,S3-Zeyrek,0.9126,FastText-Pretrained+CNN,S3-Zeyrek,0.9126,0.0,True,0e84b021a65f
+TTC-4900,Derin Ağ,Word2Vec+CNN,S3-Zeyrek,0.9104,FastText+BiGRU,S3-Zeyrek,0.9217,0.0113,False,0e84b021a65f

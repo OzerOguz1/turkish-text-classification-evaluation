@@ -1,0 +1,34 @@
+﻿Dataset,Bölüm,Durum,İlerleme,Dosya
+TTC-3600,3.1 Klasik ML,BEKLİYOR,0,TEST_classical_TTC3600.csv
+TTC-3600,4.1 Derin ağ,BEKLİYOR,0,TEST_deep_TTC3600.csv
+TTC-3600,4.2 Pretrained derin,BEKLİYOR,0,TEST_deep_pretrained_TTC3600.csv
+TTC-3600,5.2+5.3 Transformer,BEKLİYOR,0,TEST_transformers_TTC3600.csv
+TTC-3600,5.4 BERT+SVC,BEKLİYOR,0,TEST_bert_emb_svc.csv
+TTC-3600,5.7 Ablasyon,BEKLİYOR,0,ablation_design.csv
+TTC-3600,6.1 5-fold CV,BEKLİYOR,0,cv_TTC3600.csv
+TTC-3600,6.2 Çoklu tohum,BEKLİYOR,0,seed_raw_TTC3600.csv
+TTC-3600,6.2c Tohum (GPU),BEKLİYOR,0,seed_gpu_tum_kosumlar.csv
+TTC-3600,6.3 McNemar,BEKLİYOR,0,mcnemar_TTC3600.csv
+TTC-3600,7.x XAI,BEKLİYOR,0,xai_lime_transformer_TTC3600.csv
+TTC-4900,3.1 Klasik ML,BEKLİYOR,0,TEST_classical_TTC4900.csv
+TTC-4900,4.1 Derin ağ,BEKLİYOR,0,TEST_deep_TTC4900.csv
+TTC-4900,4.2 Pretrained derin,BEKLİYOR,0,TEST_deep_pretrained_TTC4900.csv
+TTC-4900,5.2+5.3 Transformer,BEKLİYOR,0,TEST_transformers_TTC4900.csv
+TTC-4900,5.4 BERT+SVC,BEKLİYOR,0,TEST_bert_emb_svc.csv
+TTC-4900,5.7 Ablasyon,BEKLİYOR,0,ablation_design.csv
+TTC-4900,6.1 5-fold CV,BEKLİYOR,0,cv_TTC4900.csv
+TTC-4900,6.2 Çoklu tohum,BEKLİYOR,0,seed_raw_TTC4900.csv
+TTC-4900,6.2c Tohum (GPU),BEKLİYOR,0,seed_gpu_tum_kosumlar.csv
+TTC-4900,6.3 McNemar,BEKLİYOR,0,mcnemar_TTC4900.csv
+TTC-4900,7.x XAI,BEKLİYOR,0,xai_lime_transformer_TTC4900.csv
+TRT-11,3.1 Klasik ML,BEKLİYOR,0,TEST_classical_TRT11.csv
+TRT-11,4.1 Derin ağ,BEKLİYOR,0,TEST_deep_TRT11.csv
+TRT-11,4.2 Pretrained derin,BEKLİYOR,0,TEST_deep_pretrained_TRT11.csv
+TRT-11,5.2+5.3 Transformer,BEKLİYOR,0,TEST_transformers_TRT11.csv
+TRT-11,5.4 BERT+SVC,BEKLİYOR,0,TEST_bert_emb_svc.csv
+TRT-11,5.7 Ablasyon,BEKLİYOR,0,ablation_design.csv
+TRT-11,6.1 5-fold CV,BEKLİYOR,0,cv_TRT11.csv
+TRT-11,6.2 Çoklu tohum,BEKLİYOR,0,seed_raw_TRT11.csv
+TRT-11,6.2c Tohum (GPU),BEKLİYOR,0,seed_gpu_tum_kosumlar.csv
+TRT-11,6.3 McNemar,BEKLİYOR,0,mcnemar_TRT11.csv
+TRT-11,7.x XAI,BEKLİYOR,0,xai_lime_transformer_TRT11.csv

@@ -1,0 +1,10 @@
+﻿Dataset,Varyant,Kume,Belge,Kelime_tipi,Kelime_belirteci,Ort_kelime_uzunlugu,Alt_kelime_per_kelime,Bolunen_kelime_yuzde,Bolunen_tip_yuzde,Tam_kelime_yuzde,UNK_kelime_yuzde,UNK_tip_yuzde,Ort_belge_kelime,Ort_belge_alt_kelime,_MUHUR
+TTC-3600,S1-Temel,test,720,32625,125828,7.23,1.391,30.97,68.15,69.03,0.0,0.0,174.8,243.1,0e84b021a65f
+TTC-3600,S2-Snowball,test,720,17857,125828,5.68,1.381,30.69,68.2,69.31,0.0,0.0,174.8,241.3,0e84b021a65f
+TTC-3600,S3-Zeyrek,test,720,10606,125828,5.82,1.243,18.61,62.81,81.39,0.0,0.0,174.8,217.3,0e84b021a65f
+TTC-4900,S1-Temel,test,980,41614,186800,7.21,1.41,32.36,72.86,67.64,0.0,0.0,190.6,268.7,0e84b021a65f
+TTC-4900,S2-Snowball,test,980,22350,186800,5.67,1.398,31.84,72.51,68.16,0.0,0.0,190.6,266.4,0e84b021a65f
+TTC-4900,S3-Zeyrek,test,980,13369,186800,5.83,1.265,20.21,68.52,79.79,0.0,0.0,190.6,241.1,0e84b021a65f
+TRT-11,S1-Temel,test,2000,55997,339158,7.34,1.384,30.68,78.44,69.32,0.0,0.0,169.6,234.7,0e84b021a65f
+TRT-11,S2-Snowball,test,2000,27869,338497,5.72,1.365,29.57,76.32,70.43,0.0,0.0,169.2,231.1,0e84b021a65f
+TRT-11,S3-Zeyrek,test,2000,16239,335527,5.86,1.239,18.16,72.82,81.84,0.0,0.0,167.8,207.8,0e84b021a65f

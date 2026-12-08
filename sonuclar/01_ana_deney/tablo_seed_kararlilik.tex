@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Tohum kararlılığı: her ailenin en iyi modeli beş rastgele tohumla yeniden eğitilmiş, tüm koşumlar \emph{aynı} test kümesinde değerlendirilmiştir. CV\%: varyasyon katsayısı.}
+\label{tab:seed_stability}
+\begin{tabular}{lllrrr}
+\toprule
+Veri seti & Aile & Model & Ort.\ F1 & Std & CV\% \\
+\midrule
+TTC-3600 & Klasik ML & LinSVC & 0.9438 & 0.0022 & 0.23 \\
+ & Derin Ağ & Word2Vec+BiGRU[S3-Zeyrek] & 0.9378 & 0.0053 & 0.57 \\
+ & Transformer & XLM-RoBERTa[S1-Temel] & 0.9438 & 0.0042 & 0.44 \\
+\midrule
+TTC-4900 & Klasik ML & LinSVC & 0.9195 & 0.0041 & 0.44 \\
+ & Derin Ağ & Word2Vec+CNN[S3-Zeyrek] & 0.9076 & 0.0052 & 0.57 \\
+ & Transformer & BERTurk[S1-Temel] & 0.9295 & 0.0067 & 0.72 \\
+\midrule
+TRT-11 & Klasik ML & LogReg & 0.7770 & 0.0020 & 0.26 \\
+ & Derin Ağ & FastText+BiGRU[S3-Zeyrek] & 0.7728 & 0.0029 & 0.37 \\
+ & Transformer & BERTurk[S1-Temel] & 0.7937 & 0.0048 & 0.61 \\
+\bottomrule
+\end{tabular}
+\end{table}

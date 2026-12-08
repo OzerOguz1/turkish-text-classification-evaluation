@@ -1,0 +1,17 @@
+﻿Bölüm,Ayar,Değer,Dataset,Etkilenen_%,Kayıp_%,Durum
+4 Derin ağ,MAX_SEQ,2048,TTC-3600,0.08,0.04,TAMAM
+4 Derin ağ,MAX_SEQ,2048,TTC-4900,0.0,0.0,TAMAM
+4 Derin ağ,MAX_SEQ,2048,TRT-11,0.11,0.28,TAMAM
+4 Derin ağ,VOCAB_MAX_SIZE,200000 (min_freq=2),TTC-3600,64.88,1.49,TAMAM
+4 Derin ağ,VOCAB_MAX_SIZE,200000 (min_freq=2),TTC-4900,63.58,1.32,TAMAM
+4 Derin ağ,VOCAB_MAX_SIZE,200000 (min_freq=2),TRT-11,58.99,0.51,TAMAM
+5 Transformer,MAX_LEN (mimari sınır),512 / head_tail,TTC-3600,8.8,8.9,MİMARİ SINIR — baş+kuyruk ile hafifletildi
+5 Transformer,MAX_LEN (mimari sınır),512 / head_tail,TTC-4900,9.2,7.2,MİMARİ SINIR — baş+kuyruk ile hafifletildi
+5 Transformer,MAX_LEN (mimari sınır),512 / head_tail,TRT-11,8.0,8.3,MİMARİ SINIR — baş+kuyruk ile hafifletildi
+4.2 Pretrained FT,KV_LIMIT,sınırsız,—,,,TAMAM (.bin kullanılıyorsa subword ile OOV yok)
+3.1/6 XGBoost,max_bin=64 · GPU,"1,200 ağaç (6 sınıf)",TTC-3600,,0.0,TAMAM — histogramlar VRAM'de
+3.1/6 XGBoost,max_bin=64 · GPU,"1,400 ağaç (7 sınıf)",TTC-4900,,0.0,TAMAM — histogramlar VRAM'de
+3.1/6 XGBoost,max_bin=64 · GPU,"2,200 ağaç (11 sınıf)",TRT-11,,0.0,TAMAM — histogramlar VRAM'de
+7 XAI,örnek sayısı / sınıf sayısı,11 / 6,TTC-3600,100.0,0.0,TAMAM — her sınıftan en az bir belge açıklanıyor
+7 XAI,örnek sayısı / sınıf sayısı,11 / 7,TTC-4900,100.0,0.0,TAMAM — her sınıftan en az bir belge açıklanıyor
+7 XAI,örnek sayısı / sınıf sayısı,11 / 11,TRT-11,100.0,0.0,TAMAM — her sınıftan en az bir belge açıklanıyor

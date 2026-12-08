@@ -1,0 +1,10 @@
+﻿Dataset,Aile,Aciklanan_model,Yontemler,n_yontem,n_ornek,_MUHUR
+TTC-3600,Klasik ML,LinSVC[S2-Snowball],"LIME, SHAP",2,6,0e84b021a65f
+TTC-3600,Derin Ağ,Word2Vec+BiGRU[S3-Zeyrek],"LIME, SHAP",2,6,0e84b021a65f
+TTC-3600,Transformer,XLM-RoBERTa[S1-Temel],"IG, LIME, SHAP",3,6,0e84b021a65f
+TTC-4900,Klasik ML,LinSVC[S2-Snowball],"LIME, SHAP",2,7,0e84b021a65f
+TTC-4900,Derin Ağ,Word2Vec+CNN[S3-Zeyrek],"IG, LIME, SHAP",3,7,0e84b021a65f
+TTC-4900,Transformer,BERTurk[S1-Temel],"IG, LIME, SHAP",3,7,0e84b021a65f
+TRT-11,Klasik ML,LogReg[S1-Temel],"LIME, SHAP",2,11,0e84b021a65f
+TRT-11,Derin Ağ,FastText+BiGRU[S3-Zeyrek],"LIME, SHAP",2,11,0e84b021a65f
+TRT-11,Transformer,BERTurk[S1-Temel],"IG, LIME, SHAP",3,11,0e84b021a65f

@@ -1,0 +1,42 @@
+\begin{table}[t]
+\centering
+\caption{Açıklama sadakati (DeYoung ve ark., 2020). Comprehensiveness yüksek, sufficiency düşük olmalıdır. \emph{Rastgele} satırı temel çizgidir.}
+\label{tab:xai_faithfulness}
+\begin{tabular}{lllrrrr}
+\toprule
+Veri seti & Aile & Yöntem & Comp@20 & Suff@20 & AOPC$_{comp}$ & AOPC$_{suff}$ \\
+\midrule
+TRT-11 & Derin Ağ & LIME & +0.4739 & +0.0361 & +0.3121 & +0.0533 \\
+TRT-11 & Derin Ağ & Rastgele & +0.1840 & +0.1438 & +0.1462 & +0.1617 \\
+TRT-11 & Derin Ağ & SHAP & +0.3611 & +0.0594 & +0.2936 & +0.0655 \\
+TRT-11 & Klasik ML & LIME & +0.4582 & -0.2015 & +0.3432 & -0.1465 \\
+TRT-11 & Klasik ML & Rastgele & +0.1813 & +0.1122 & +0.1593 & +0.1257 \\
+TRT-11 & Klasik ML & SHAP & +0.4607 & -0.1987 & +0.3583 & -0.1675 \\
+TRT-11 & Transformer & IG & +0.3343 & -0.0537 & +0.3610 & +0.0060 \\
+TRT-11 & Transformer & LIME & +0.3058 & +0.1316 & +0.2331 & +0.1547 \\
+TRT-11 & Transformer & Rastgele & +0.1571 & +0.1047 & +0.1282 & +0.2186 \\
+TRT-11 & Transformer & SHAP & +0.2859 & +0.1354 & +0.2927 & +0.1408 \\
+TTC-3600 & Derin Ağ & LIME & +0.3520 & -0.0190 & +0.3318 & -0.0185 \\
+TTC-3600 & Derin Ağ & Rastgele & +0.1109 & -0.0159 & +0.0593 & +0.2622 \\
+TTC-3600 & Derin Ağ & SHAP & +0.1971 & -0.0189 & +0.3249 & +0.0384 \\
+TTC-3600 & Klasik ML & LIME & +0.6360 & -0.0676 & +0.4848 & -0.0564 \\
+TTC-3600 & Klasik ML & Rastgele & +0.0717 & +0.2465 & +0.0724 & +0.3706 \\
+TTC-3600 & Klasik ML & SHAP & +0.6287 & -0.0687 & +0.5123 & -0.0477 \\
+TTC-3600 & Transformer & IG & +0.1644 & +0.0065 & +0.1797 & +0.0558 \\
+TTC-3600 & Transformer & LIME & +0.2650 & +0.0031 & +0.2711 & +0.0262 \\
+TTC-3600 & Transformer & Rastgele & +0.0570 & +0.0029 & +0.0279 & +0.2405 \\
+TTC-3600 & Transformer & SHAP & +0.1663 & +0.0011 & +0.3222 & +0.0203 \\
+TTC-4900 & Derin Ağ & IG & +0.4333 & -0.0967 & +0.3963 & -0.0894 \\
+TTC-4900 & Derin Ağ & LIME & +0.2323 & +0.1857 & +0.1885 & +0.1788 \\
+TTC-4900 & Derin Ağ & Rastgele & +0.0891 & -0.0738 & +0.0995 & +0.0749 \\
+TTC-4900 & Derin Ağ & SHAP & +0.1945 & +0.1853 & +0.1770 & +0.1849 \\
+TTC-4900 & Klasik ML & LIME & +0.3499 & +0.0699 & +0.2463 & +0.0820 \\
+TTC-4900 & Klasik ML & Rastgele & +0.0739 & +0.1276 & +0.0651 & +0.1535 \\
+TTC-4900 & Klasik ML & SHAP & +0.3773 & +0.0842 & +0.2684 & +0.1067 \\
+TTC-4900 & Transformer & IG & +0.5403 & +0.0475 & +0.3773 & +0.0750 \\
+TTC-4900 & Transformer & LIME & +0.1431 & +0.0658 & +0.1239 & +0.0841 \\
+TTC-4900 & Transformer & Rastgele & +0.1400 & +0.1625 & +0.0712 & +0.3093 \\
+TTC-4900 & Transformer & SHAP & +0.1758 & +0.0375 & +0.2119 & +0.1206 \\
+\bottomrule
+\end{tabular}
+\end{table}

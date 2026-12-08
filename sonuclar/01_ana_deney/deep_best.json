@@ -1,0 +1,20 @@
+{
+  "TTC-3600": {
+    "val": 0.9722357214205396,
+    "var": "S3-Zeyrek",
+    "emb": "Word2Vec",
+    "arch": "BiGRU"
+  },
+  "TTC-4900": {
+    "val": 0.9221729267722856,
+    "var": "S3-Zeyrek",
+    "emb": "Word2Vec",
+    "arch": "CNN"
+  },
+  "TRT-11": {
+    "val": 0.7869667107165949,
+    "var": "S3-Zeyrek",
+    "emb": "FastText",
+    "arch": "BiGRU"
+  }
+}

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{TTC-3600 veri setinde en iyi 10 sonuç (Makro-F1'e göre sıralı). Tüm modeller özdeş tabakalı bölünme (tohum=42, \%70/\%10/\%20) üzerinde eğitilmiş ve değerlendirilmiştir.}
+\label{tab:ttc_3600_top10}
+\begin{tabular}{clllrrr}
+\toprule
+\# & Model & Aile & Ön işleme & Makro-F1 & Doğruluk & Fark (Tr$-$Te) \\
+\midrule
+1 & BERTurk & Transformer & S1-Temel & 0.9583 & 0.9583 & +0.0386 \\
+2 & BERTurk & Transformer & S3-Zeyrek & 0.9529 & 0.9528 & +0.0329 \\
+3 & BERTurk-CLS(ince ayar)+LinSVC & Hibrit (BERT+SVC) & S1-Temel & 0.9528 & 0.9528 & +0.0472 \\
+4 & BERTurk & Transformer & S2-Snowball & 0.9515 & 0.9514 & +0.0473 \\
+5 & LinSVC & Klasik ML & S1-Temel & 0.9500 & 0.9500 & +0.0496 \\
+6 & XLM-RoBERTa & Transformer & S1-Temel & 0.9486 & 0.9486 & +0.0379 \\
+7 & LogReg & Klasik ML & S2-Snowball & 0.9444 & 0.9444 & +0.0437 \\
+8 & ELECTRA-TR & Transformer & S1-Temel & 0.9444 & 0.9444 & +0.0341 \\
+9 & LinSVC & Klasik ML & S2-Snowball & 0.9443 & 0.9444 & +0.0553 \\
+10 & Word2Vec+BiGRU & Derin Ağ & S3-Zeyrek & 0.9433 & 0.9431 & +0.0547 \\
+\bottomrule
+\end{tabular}
+\end{table}

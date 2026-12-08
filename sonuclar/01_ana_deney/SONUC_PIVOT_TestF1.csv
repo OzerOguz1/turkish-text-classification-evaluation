@@ -1,0 +1,107 @@
+﻿Aile,Yontem,TRT-11,TTC-3600,TTC-4900,Ortalama
+Transformer,BERTurk[S1-Temel],0.7946,0.9583,0.9355,0.8961
+Hibrit (BERT+SVC),BERTurk-CLS(ince ayar)+LinSVC[S1-Temel],0.7912,0.9528,0.9326,0.8922
+Transformer,ELECTRA-TR[S1-Temel],0.7868,0.9444,0.9274,0.8862
+Transformer,BERTurk[S3-Zeyrek],0.7887,0.9529,0.916,0.8859
+Transformer,BERTurk[S2-Snowball],0.7888,0.9515,0.9162,0.8855
+Klasik ML,LinSVC[S1-Temel],0.7713,0.95,0.9252,0.8822
+Transformer,XLM-RoBERTa[S1-Temel],0.7882,0.9486,0.9081,0.8816
+Klasik ML,LinSVC[S2-Snowball],0.7745,0.9443,0.9229,0.8806
+Transformer,ELECTRA-TR[S2-Snowball],0.7804,0.9326,0.9244,0.8791
+Klasik ML,LinSVC[S3-Zeyrek],0.7723,0.9416,0.9208,0.8782
+Transformer,XLM-RoBERTa[S3-Zeyrek],0.776,0.9372,0.9155,0.8762
+Transformer,XLM-RoBERTa[S2-Snowball],0.7755,0.9417,0.9096,0.8756
+Transformer,ELECTRA-TR[S3-Zeyrek],0.7701,0.9417,0.9138,0.8752
+Klasik ML,LogReg[S2-Snowball],0.7746,0.9444,0.9067,0.8752
+Derin Ağ,Word2Vec+GRU[S3-Zeyrek],0.7712,0.9403,0.9139,0.8751
+Derin Ağ,Word2Vec+BiGRU[S3-Zeyrek],0.7722,0.9433,0.9087,0.8747
+Derin Ağ,Word2Vec+CNN[S3-Zeyrek],0.7774,0.936,0.9104,0.8746
+Transformer,mBERT[S1-Temel],0.7725,0.9374,0.9129,0.8743
+Derin Ağ,Word2Vec+GRU[S2-Snowball],0.7747,0.932,0.9155,0.8741
+Klasik ML,LogReg[S1-Temel],0.7747,0.9403,0.9068,0.8739
+Derin Ağ,FastText+BiGRU[S3-Zeyrek],0.7718,0.9275,0.9217,0.8737
+Derin Ağ,FastText+GRU[S3-Zeyrek],0.7705,0.9402,0.91,0.8736
+Derin Ağ,Word2Vec+BiGRU[S2-Snowball],0.7724,0.9403,0.9068,0.8732
+Derin Ağ,FastText+CNN[S3-Zeyrek],0.776,0.9292,0.9118,0.8723
+Klasik ML,LogReg[S3-Zeyrek],0.7738,0.936,0.9068,0.8722
+Derin Ağ,Word2Vec+BiGRU[S1-Temel],0.7818,0.9249,0.9072,0.8713
+Transformer,DistilBERT[S3-Zeyrek],0.7651,0.9403,0.9068,0.8707
+Derin Ağ,FastText+GRU[S2-Snowball],0.7775,0.935,0.8991,0.8705
+Transformer,mBERT[S3-Zeyrek],0.7678,0.9374,0.9055,0.8702
+Transformer,mBERT[S2-Snowball],0.769,0.9347,0.9019,0.8685
+Derin Ağ,Word2Vec+CNN[S1-Temel],0.7772,0.9277,0.8981,0.8677
+Transformer,DistilBERT[S1-Temel],0.7641,0.9276,0.9097,0.8671
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiGRU[S3-Zeyrek],0.7595,0.932,0.9078,0.8664
+Derin Ağ (Pretrained FT),FastText-Pretrained+CNN[S1-Temel],0.7663,0.9292,0.9031,0.8662
+Derin Ağ,FastText+BiGRU[S2-Snowball],0.7741,0.9361,0.8868,0.8657
+Derin Ağ,Random+CNN[S3-Zeyrek],0.7718,0.9294,0.8957,0.8656
+Derin Ağ,Word2Vec+CNN[S2-Snowball],0.7759,0.9223,0.8947,0.8643
+Derin Ağ (Pretrained FT),FastText-Pretrained+GRU[S3-Zeyrek],0.7621,0.9358,0.8944,0.8641
+Derin Ağ,FastText+BiGRU[S1-Temel],0.7751,0.9115,0.9057,0.8641
+Derin Ağ (Pretrained FT),FastText-Pretrained+CNN[S3-Zeyrek],0.7568,0.9202,0.9126,0.8632
+Derin Ağ,FastText+CNN[S2-Snowball],0.7785,0.9183,0.8926,0.8631
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiGRU[S2-Snowball],0.7566,0.9264,0.906,0.863
+Derin Ağ,FastText+CNN[S1-Temel],0.776,0.9195,0.8932,0.8629
+Derin Ağ,FastText+BiLSTM[S2-Snowball],0.7562,0.9224,0.9077,0.8621
+Derin Ağ,Random+CNN[S1-Temel],0.7582,0.9309,0.8953,0.8615
+Derin Ağ,Word2Vec+BiLSTM[S2-Snowball],0.7642,0.922,0.8984,0.8615
+Derin Ağ,Random+CNN[S2-Snowball],0.7675,0.9222,0.8944,0.8614
+Derin Ağ,Word2Vec+BiLSTM[S3-Zeyrek],0.7556,0.9226,0.9056,0.8613
+Derin Ağ,Word2Vec+GRU[S1-Temel],0.7796,0.9071,0.8953,0.8607
+Derin Ağ (Pretrained FT),FastText-Pretrained+CNN[S2-Snowball],0.7629,0.9164,0.9012,0.8602
+Derin Ağ (Pretrained FT),FastText-Pretrained+GRU[S1-Temel],0.7634,0.9223,0.8921,0.8593
+Derin Ağ,FastText+BiLSTM[S1-Temel],0.7568,0.9209,0.8999,0.8592
+Derin Ağ,FastText+BiLSTM[S3-Zeyrek],0.7564,0.9105,0.9108,0.8592
+Klasik ML,CompNB[S1-Temel],0.7363,0.9342,0.9053,0.8586
+Derin Ağ,FastText+LSTM[S3-Zeyrek],0.7525,0.9277,0.8921,0.8574
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiGRU[S1-Temel],0.7625,0.9224,0.8867,0.8572
+Transformer,DistilBERT[S2-Snowball],0.7648,0.9139,0.8924,0.857
+Klasik ML,CompNB[S2-Snowball],0.7354,0.9369,0.8968,0.8564
+Derin Ağ,Random+BiLSTM[S3-Zeyrek],0.7418,0.9229,0.9035,0.8561
+Derin Ağ,Random+BiGRU[S2-Snowball],0.7586,0.9181,0.8895,0.8554
+Derin Ağ,FastText+GRU[S1-Temel],0.7761,0.8936,0.8949,0.8549
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiLSTM[S3-Zeyrek],0.7441,0.9246,0.8955,0.8547
+Klasik ML,NB[S2-Snowball],0.7381,0.9317,0.8939,0.8546
+Derin Ağ,Word2Vec+LSTM[S2-Snowball],0.7599,0.9194,0.8842,0.8545
+Klasik ML,NB[S1-Temel],0.7367,0.9287,0.8974,0.8543
+Derin Ağ,Word2Vec+BiLSTM[S1-Temel],0.7564,0.9104,0.8955,0.8541
+Klasik ML,ExtraTr[S2-Snowball],0.74,0.9263,0.8952,0.8538
+Klasik ML,CompNB[S3-Zeyrek],0.7355,0.9312,0.8945,0.8537
+Derin Ağ,Random+BiGRU[S3-Zeyrek],0.7455,0.92,0.895,0.8535
+Derin Ağ,Word2Vec+LSTM[S3-Zeyrek],0.7468,0.9058,0.9073,0.8533
+Klasik ML,ExtraTr[S3-Zeyrek],0.7421,0.9247,0.8927,0.8532
+Klasik ML,XGB[S3-Zeyrek],0.7605,0.9086,0.8906,0.8532
+Klasik ML,XGB[S2-Snowball],0.7573,0.9137,0.8877,0.8529
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiLSTM[S2-Snowball],0.748,0.9137,0.8959,0.8525
+Derin Ağ,Random+GRU[S3-Zeyrek],0.7573,0.9185,0.8807,0.8522
+Hibrit (BERT+SVC),BERTurk-CLS(donuk)+LinSVC[S1-Temel],0.7351,0.9182,0.9008,0.8514
+Derin Ağ (Pretrained FT),FastText-Pretrained+GRU[S2-Snowball],0.7615,0.9182,0.8729,0.8509
+Klasik ML,ExtraTr[S1-Temel],0.7355,0.9277,0.8887,0.8506
+Derin Ağ,FastText+LSTM[S1-Temel],0.7586,0.8954,0.889,0.8477
+Derin Ağ (Pretrained FT),FastText-Pretrained+LSTM[S2-Snowball],0.7417,0.9108,0.8864,0.8463
+Hibrit (BERT+SVC),BERTurk-CLS(donuk)+LinSVC[S2-Snowball],0.7305,0.9237,0.8843,0.8462
+Klasik ML,RF[S3-Zeyrek],0.7316,0.9178,0.8888,0.8461
+Derin Ağ,Random+GRU[S1-Temel],0.7532,0.9048,0.8802,0.8461
+Hibrit (BERT+SVC),BERTurk-CLS(donuk)+LinSVC[S3-Zeyrek],0.7335,0.9235,0.8781,0.845
+Klasik ML,NB[S3-Zeyrek],0.7337,0.922,0.877,0.8442
+Klasik ML,XGB[S1-Temel],0.7521,0.8983,0.8822,0.8442
+Derin Ağ,Random+LSTM[S3-Zeyrek],0.7434,0.919,0.8672,0.8432
+Derin Ağ,Random+GRU[S2-Snowball],0.7493,0.9088,0.8716,0.8432
+Klasik ML,RF[S2-Snowball],0.7305,0.9178,0.8803,0.8429
+Derin Ağ,Random+BiLSTM[S2-Snowball],0.7432,0.9046,0.88,0.8426
+Klasik ML,KNN[S2-Snowball],0.7325,0.9166,0.8774,0.8422
+Derin Ağ (Pretrained FT),FastText-Pretrained+LSTM[S1-Temel],0.7422,0.901,0.8817,0.8416
+Derin Ağ (Pretrained FT),FastText-Pretrained+LSTM[S3-Zeyrek],0.7476,0.8976,0.877,0.8407
+Derin Ağ,Word2Vec+LSTM[S1-Temel],0.7504,0.8868,0.8842,0.8405
+Derin Ağ,Random+LSTM[S2-Snowball],0.7356,0.9033,0.8814,0.8401
+Klasik ML,RF[S1-Temel],0.7315,0.9082,0.8802,0.84
+Derin Ağ,Random+BiGRU[S1-Temel],0.7456,0.8971,0.8731,0.8386
+Klasik ML,KNN[S3-Zeyrek],0.7318,0.908,0.8727,0.8375
+Klasik ML,KNN[S1-Temel],0.7247,0.9154,0.8625,0.8342
+Derin Ağ (Pretrained FT),FastText-Pretrained+BiLSTM[S1-Temel],0.7388,0.8743,0.8885,0.8339
+Derin Ağ,Random+BiLSTM[S1-Temel],0.7332,0.8836,0.8825,0.8331
+Derin Ağ,FastText+LSTM[S2-Snowball],0.7596,0.8685,0.8604,0.8295
+Derin Ağ,Random+LSTM[S1-Temel],0.7446,0.8513,0.8892,0.8284
+Klasik ML,DT[S2-Snowball],0.5833,0.7842,0.7326,0.7
+Klasik ML,DT[S3-Zeyrek],0.5834,0.7835,0.7184,0.6951
+Klasik ML,DT[S1-Temel],0.5702,0.7906,0.6897,0.6835

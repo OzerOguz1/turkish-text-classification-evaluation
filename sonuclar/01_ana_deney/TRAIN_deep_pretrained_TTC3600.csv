@@ -1,0 +1,16 @@
+﻿Preprocess,Embedding,Arch,Macro-F1,Accuracy,_MUHUR
+S1-Temel,FastText-Pretrained,CNN,0.9996,0.9996,0e84b021a65f
+S1-Temel,FastText-Pretrained,LSTM,0.9952,0.9952,0e84b021a65f
+S1-Temel,FastText-Pretrained,BiLSTM,0.9925,0.9925,0e84b021a65f
+S1-Temel,FastText-Pretrained,GRU,0.9996,0.9996,0e84b021a65f
+S1-Temel,FastText-Pretrained,BiGRU,1.0,1.0,0e84b021a65f
+S2-Snowball,FastText-Pretrained,CNN,0.9721,0.9722,0e84b021a65f
+S2-Snowball,FastText-Pretrained,LSTM,0.9964,0.9964,0e84b021a65f
+S2-Snowball,FastText-Pretrained,BiLSTM,0.9901,0.9901,0e84b021a65f
+S2-Snowball,FastText-Pretrained,GRU,0.9976,0.9976,0e84b021a65f
+S2-Snowball,FastText-Pretrained,BiGRU,0.9996,0.9996,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,CNN,0.9861,0.9861,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,LSTM,0.9869,0.9869,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,BiLSTM,0.9996,0.9996,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,GRU,0.9877,0.9877,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,BiGRU,0.9988,0.9988,0e84b021a65f

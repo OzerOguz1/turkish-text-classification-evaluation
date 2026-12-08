@@ -1,0 +1,31 @@
+kontrol,dataset,beklenen,bulunan,tolerans,durum
+bölüm boyutları,TTC-3600,"(2520, 360, 720)","(2520, 360, 720)",,uyumlu
+parmak izi idx_tr,TTC-3600,d4978e94a474,d4978e94a474,,uyumlu
+parmak izi idx_va,TTC-3600,e5bf5700241a,e5bf5700241a,,uyumlu
+parmak izi idx_te,TTC-3600,08c57601def5,08c57601def5,,uyumlu
+parmak izi y_te,TTC-3600,314dd35df5b6,314dd35df5b6,,uyumlu
+parmak izi S1_te,TTC-3600,ec6fc8ba93ee,ec6fc8ba93ee,,uyumlu
+parmak izi S2_te,TTC-3600,006926dd8a88,006926dd8a88,,uyumlu
+indeks ayrıklığı,TTC-3600,True,True,,uyumlu
+bölüm boyutları,TTC-4900,"(3430, 490, 980)","(3430, 490, 980)",,uyumlu
+parmak izi idx_tr,TTC-4900,ce4543355d38,ce4543355d38,,uyumlu
+parmak izi idx_va,TTC-4900,bdfa4b5055a0,bdfa4b5055a0,,uyumlu
+parmak izi idx_te,TTC-4900,26358a4994d7,26358a4994d7,,uyumlu
+parmak izi y_te,TTC-4900,f6541c903fa0,f6541c903fa0,,uyumlu
+parmak izi S1_te,TTC-4900,52d7348418f2,52d7348418f2,,uyumlu
+parmak izi S2_te,TTC-4900,b9d323756497,b9d323756497,,uyumlu
+indeks ayrıklığı,TTC-4900,True,True,,uyumlu
+bölüm boyutları,TRT-11,"(24458, 3494, 6989)","(24458, 3494, 6989)",,uyumlu
+parmak izi idx_tr,TRT-11,ef23d2e7670c,ef23d2e7670c,,uyumlu
+parmak izi idx_va,TRT-11,5ea295162096,5ea295162096,,uyumlu
+parmak izi idx_te,TRT-11,f00173be23bd,f00173be23bd,,uyumlu
+parmak izi y_te,TRT-11,b91e2b4d2313,b91e2b4d2313,,uyumlu
+parmak izi S1_te,TRT-11,37a1e35a6f24,37a1e35a6f24,,uyumlu
+parmak izi S2_te,TRT-11,b1561c0dde16,b1561c0dde16,,uyumlu
+indeks ayrıklığı,TRT-11,True,True,,uyumlu
+parmak izi S3_te,TTC-3600,09a28ccc0ec7,09a28ccc0ec7,,uyumlu
+S3 önbelleği boyutları,TTC-3600,"(2520, 360, 720)","(2520, 360, 720)",,uyumlu
+parmak izi S3_te,TTC-4900,c0d8bf4241d1,c0d8bf4241d1,,uyumlu
+S3 önbelleği boyutları,TTC-4900,"(3430, 490, 980)","(3430, 490, 980)",,uyumlu
+parmak izi S3_te,TRT-11,dc892ace866d,dc892ace866d,,uyumlu
+S3 önbelleği boyutları,TRT-11,"(24458, 3494, 6989)","(24458, 3494, 6989)",,uyumlu

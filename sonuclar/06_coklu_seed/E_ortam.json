@@ -1,0 +1,34 @@
+{
+ "tarih": "2026-12-08 12:03",
+ "python": "3.13.16",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "test_modu": false,
+ "seeds_E": [
+  42,
+  123,
+  456
+ ],
+ "senaryo_E": [
+  "S1",
+  "S2",
+  "S3",
+  "S0"
+ ],
+ "referans": "S1",
+ "a_kosulari_kullanildi": true,
+ "berturk": "dbmdz/bert-base-turkish-cased",
+ "max_len": 512,
+ "head_token": 128,
+ "epoch": 12,
+ "patience": 3,
+ "batch": 32,
+ "lr": 2e-05,
+ "weight_decay": 0.01,
+ "warmup": 0.1,
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "sklearn": "1.6.1",
+ "scipy": "1.16.3",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3"
+}

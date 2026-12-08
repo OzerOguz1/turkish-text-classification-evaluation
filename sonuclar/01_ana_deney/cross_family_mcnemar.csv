@@ -1,0 +1,10 @@
+﻿Dataset,Aile_A,Model_A,Acc_A,Aile_B,Model_B,Acc_B,yalniz_A_dogru,yalniz_B_dogru,p-value,Fark,GA_alt,GA_ust,Uyusmayan,MSF,p_holm,Anlamli(0.05),p_gosterim,p_holm_gosterim,_MUHUR
+TTC-3600,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9444,Derin Ağ,Derin: Word2Vec+BiGRU[S3-Zeyrek],0.9431,17,16,1.0,0.0014,-0.0142,0.017,33,0.0156,1.0,False,1.000,1.000,0e84b021a65f
+TTC-3600,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9444,Transformer,Transformer: XLM-RoBERTa[S1-Temel],0.9486,16,19,0.735317,-0.0042,-0.0203,0.0119,35,0.0161,1.0,False,0.735,1.000,0e84b021a65f
+TTC-3600,Derin Ağ,Derin: Word2Vec+BiGRU[S3-Zeyrek],0.9431,Transformer,Transformer: XLM-RoBERTa[S1-Temel],0.9486,17,21,0.626496,-0.0056,-0.0223,0.0112,38,0.0168,1.0,False,0.626,1.000,0e84b021a65f
+TTC-4900,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9235,Derin Ağ,Derin: Word2Vec+CNN[S3-Zeyrek],0.9112,29,17,0.104833,0.0122,-0.0013,0.0258,46,0.0136,0.209666,False,0.105,0.210,0e84b021a65f
+TTC-4900,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9235,Transformer,Transformer: BERTurk[S1-Temel],0.9357,23,35,0.148635,-0.0122,-0.0275,0.003,58,0.0152,0.209666,False,0.149,0.210,0e84b021a65f
+TTC-4900,Derin Ağ,Derin: Word2Vec+CNN[S3-Zeyrek],0.9112,Transformer,Transformer: BERTurk[S1-Temel],0.9357,28,52,0.010127,-0.0245,-0.0424,-0.0066,80,0.0179,0.03038,True,0.010,0.030,0e84b021a65f
+TRT-11,Klasik ML,Klasik: LogReg[S1-Temel],0.7761,Derin Ağ,Derin: FastText+BiGRU[S3-Zeyrek],0.7719,415,386,0.322501,0.0041,-0.0038,0.0121,801,0.0079,0.322501,False,0.323,0.323,0e84b021a65f
+TRT-11,Klasik ML,Klasik: LogReg[S1-Temel],0.7761,Transformer,Transformer: BERTurk[S1-Temel],0.7964,380,522,3e-06,-0.0203,-0.0287,-0.0119,902,0.0084,5e-06,True,<0.001,<0.001,0e84b021a65f
+TRT-11,Derin Ağ,Derin: FastText+BiGRU[S3-Zeyrek],0.7719,Transformer,Transformer: BERTurk[S1-Temel],0.7964,374,545,0.0,-0.0245,-0.033,-0.016,919,0.0085,0.0,True,<0.001,<0.001,0e84b021a65f

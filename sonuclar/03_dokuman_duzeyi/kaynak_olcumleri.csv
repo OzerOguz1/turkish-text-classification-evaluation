@@ -1,0 +1,13 @@
+﻿Veri seti,Aile ve model,İşlemci,Parametre (M),"Model boyutu, MiB","Gecikme, ms","Verim, belge/s",Tepe GPU belleği (MiB),Test makro-F1
+TTC-3600,"Klasik, LinSVC[S2]",CPU,—,"2,62","3,217","2.453,6",—,"0,9443"
+TTC-3600,"Derin, W2V+BiGRU[S3]",GPU,—,"16,95","1,252","5.260,7",—,"0,9433"
+TTC-3600,"Transformer, XLM-R[S1]",GPU,"278,0","1.060,70","10,580","171,6","3.631,2","0,9486"
+TTC-3600,"Transformer, XLM-R[S1]",CPU,"278,0","1.060,70","538,760","1,0",—,"0,9486"
+TTC-4900,"Klasik, LinSVC[S2]",CPU,—,"2,96","3,286","2.388,9",—,"0,9229"
+TTC-4900,"Derin, W2V+CNN[S3]",GPU,—,"20,53","1,111","6.666,0",—,"0,9104"
+TTC-4900,"Transformer, BERTurk[S1]",GPU,"110,6","422,00","10,690","168,2","2.992,6","0,9355"
+TTC-4900,"Transformer, BERTurk[S1]",CPU,"110,6","422,00","530,460","1,0",—,"0,9355"
+TRT-11,"Klasik, LogReg[S1]",CPU,—,"1,84","1,458","3.083,0",—,"0,7747"
+TRT-11,"Derin, FT+BiGRU[S3]",GPU,—,"40,34","1,205","5.470,3",—,"0,7718"
+TRT-11,"Transformer, BERTurk[S1]",GPU,"110,6","422,00","9,830","172,3","2.992,6","0,7946"
+TRT-11,"Transformer, BERTurk[S1]",CPU,"110,6","422,00","439,280","1,0",—,"0,7946"

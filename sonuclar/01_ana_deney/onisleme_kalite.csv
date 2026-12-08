@@ -1,0 +1,37 @@
+﻿Dataset,Olcum,Deger,Durum
+TTC-3600,S1 kalıntı token sayısı,0.0,TEMİZ
+TTC-4900,S1 kalıntı token sayısı,0.0,TEMİZ
+TRT-11,S1 kalıntı token sayısı,0.0,TEMİZ
+TTC-3600,S2 token kaybı %,0.0,TAMAM
+TTC-3600,S3 token kaybı %,0.0,TAMAM
+TTC-4900,S2 token kaybı %,0.0,TAMAM
+TTC-4900,S3 token kaybı %,0.0,TAMAM
+TRT-11,S2 token kaybı %,0.0,TAMAM
+TRT-11,S3 token kaybı %,0.0,TAMAM
+TTC-3600,S1 sözlük boyutu,73023.0,—
+TTC-3600,S2 sözlük daralması %,50.9,—
+TTC-3600,S3 sözlük daralması %,71.6,—
+TTC-3600,S2 aşırı gövdeleme % (kök≤2),2.18,KORUMA AKTİF
+TTC-4900,S1 sözlük boyutu,87622.0,—
+TTC-4900,S2 sözlük daralması %,51.3,—
+TTC-4900,S3 sözlük daralması %,71.1,—
+TTC-4900,S2 aşırı gövdeleme % (kök≤2),2.05,KORUMA AKTİF
+TRT-11,S1 sözlük boyutu,211557.0,—
+TRT-11,S2 sözlük daralması %,56.1,—
+TRT-11,S3 sözlük daralması %,73.1,—
+TRT-11,S2 aşırı gövdeleme % (kök≤2),1.61,KORUMA AKTİF
+TTC-3600,S2 birleştirme (token %),34.91,Snowball'un doğası
+TTC-3600,S2 sözde kök (kelime %),16.1,Snowball'un doğası
+TTC-4900,S2 birleştirme (token %),35.57,Snowball'un doğası
+TTC-4900,S2 sözde kök (kelime %),17.6,Snowball'un doğası
+TRT-11,S2 birleştirme (token %),41.37,Snowball'un doğası
+TRT-11,S2 sözde kök (kelime %),21.1,Snowball'un doğası
+TTC-3600,Zeyrek çözümleme %,99.4,TAMAM
+TTC-3600,Zeyrek beraberlik %,3.5,—
+TTC-3600,Beraberlik: sıklıkla çözülen %,89.7,M24 kuralı
+TTC-4900,Zeyrek çözümleme %,99.3,TAMAM
+TTC-4900,Zeyrek beraberlik %,3.6,—
+TTC-4900,Beraberlik: sıklıkla çözülen %,88.4,M24 kuralı
+TRT-11,Zeyrek çözümleme %,99.3,TAMAM
+TRT-11,Zeyrek beraberlik %,3.6,—
+TRT-11,Beraberlik: sıklıkla çözülen %,96.6,M24 kuralı

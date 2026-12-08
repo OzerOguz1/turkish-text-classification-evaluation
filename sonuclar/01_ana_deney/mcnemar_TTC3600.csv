@@ -1,0 +1,11 @@
+﻿A,B,yalniz_A_dogru,yalniz_B_dogru,p-value,p_holm,Anlamli(0.05),p_gosterim,p_holm_gosterim,_MUHUR
+LinSVC[S2-Snowball],LinSVC[S3-Zeyrek],7,5,0.774414,1.0,False,0.774,1.000,0e84b021a65f
+LinSVC[S2-Snowball],LogReg[S2-Snowball],4,4,1.0,1.0,False,1.000,1.000,0e84b021a65f
+LinSVC[S2-Snowball],LogReg[S3-Zeyrek],10,4,0.179565,1.0,False,0.180,1.000,0e84b021a65f
+LinSVC[S2-Snowball],CompNB[S1-Temel],17,10,0.248213,1.0,False,0.248,1.000,0e84b021a65f
+LinSVC[S3-Zeyrek],LogReg[S2-Snowball],6,8,0.790527,1.0,False,0.791,1.000,0e84b021a65f
+LinSVC[S3-Zeyrek],LogReg[S3-Zeyrek],6,2,0.289062,1.0,False,0.289,1.000,0e84b021a65f
+LinSVC[S3-Zeyrek],CompNB[S1-Temel],16,11,0.441418,1.0,False,0.441,1.000,0e84b021a65f
+LogReg[S2-Snowball],LogReg[S3-Zeyrek],8,2,0.109375,1.0,False,0.109,1.000,0e84b021a65f
+LogReg[S2-Snowball],CompNB[S1-Temel],15,8,0.21004,1.0,False,0.210,1.000,0e84b021a65f
+LogReg[S3-Zeyrek],CompNB[S1-Temel],12,11,1.0,1.0,False,1.000,1.000,0e84b021a65f

@@ -1,0 +1,16 @@
+﻿Preprocess,Embedding,Arch,Macro-F1,Accuracy,Sure(dk),F1_Train,Gap,Best_Epoch,Val_F1,Kapsama,_MUHUR
+S1-Temel,FastText-Pretrained,CNN,0.9292,0.9292,0.1,0.9996,0.0704,6,0.936,0.954,0e84b021a65f
+S1-Temel,FastText-Pretrained,LSTM,0.901,0.9014,0.1,0.9952,0.0942,7,0.9134,0.954,0e84b021a65f
+S1-Temel,FastText-Pretrained,BiLSTM,0.8743,0.875,0.1,0.9925,0.1182,5,0.9246,0.954,0e84b021a65f
+S1-Temel,FastText-Pretrained,GRU,0.9223,0.9222,0.0,0.9996,0.0773,6,0.9395,0.954,0e84b021a65f
+S1-Temel,FastText-Pretrained,BiGRU,0.9224,0.9222,0.1,1.0,0.0776,6,0.944,0.954,0e84b021a65f
+S2-Snowball,FastText-Pretrained,CNN,0.9164,0.9167,0.0,0.9721,0.0557,3,0.9304,0.797,0e84b021a65f
+S2-Snowball,FastText-Pretrained,LSTM,0.9108,0.9111,0.1,0.9964,0.0856,7,0.939,0.797,0e84b021a65f
+S2-Snowball,FastText-Pretrained,BiLSTM,0.9137,0.9139,0.1,0.9901,0.0764,4,0.9414,0.797,0e84b021a65f
+S2-Snowball,FastText-Pretrained,GRU,0.9182,0.9181,0.0,0.9976,0.0794,5,0.9334,0.797,0e84b021a65f
+S2-Snowball,FastText-Pretrained,BiGRU,0.9264,0.9264,0.1,0.9996,0.0732,8,0.9528,0.797,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,CNN,0.9202,0.9208,0.0,0.9861,0.0658,4,0.9388,0.879,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,LSTM,0.8976,0.8972,0.1,0.9869,0.0893,5,0.931,0.879,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,BiLSTM,0.9246,0.925,0.1,0.9996,0.075,10,0.9531,0.879,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,GRU,0.9358,0.9361,0.0,0.9877,0.0519,3,0.9529,0.879,0e84b021a65f
+S3-Zeyrek,FastText-Pretrained,BiGRU,0.932,0.9319,0.1,0.9988,0.0668,7,0.9612,0.879,0e84b021a65f

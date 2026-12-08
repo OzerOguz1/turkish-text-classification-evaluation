@@ -1,0 +1,4 @@
+dataset,varyant,seed,model,val_f1,test_f1,test_acc,best_epoch,son_epoch,sure_s
+TTC-3600,S1temiz,42,dbmdz/bert-base-turkish-cased,0.9680776882796196,0.9622135523617452,0.9625,3,6,222.3
+TTC-4900,S1temiz,42,dbmdz/bert-base-turkish-cased,0.9317237484932132,0.91888428221994,0.9193877551020408,2,5,243.7
+TRT-11,S1temiz,42,dbmdz/bert-base-turkish-cased,0.8152047606935462,0.8002504964618471,0.8025468593504078,3,6,3873.1

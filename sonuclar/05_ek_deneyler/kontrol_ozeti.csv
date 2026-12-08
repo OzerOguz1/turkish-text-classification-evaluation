@@ -1,0 +1,84 @@
+kontrol,dataset,beklenen,bulunan,tolerans,durum
+bölüm boyutları,TTC-3600,"(2520, 360, 720)","(2520, 360, 720)",,uyumlu
+parmak izi idx_tr,TTC-3600,d4978e94a474,d4978e94a474,,uyumlu
+parmak izi idx_va,TTC-3600,e5bf5700241a,e5bf5700241a,,uyumlu
+parmak izi idx_te,TTC-3600,08c57601def5,08c57601def5,,uyumlu
+parmak izi y_te,TTC-3600,314dd35df5b6,314dd35df5b6,,uyumlu
+parmak izi S1_te,TTC-3600,ec6fc8ba93ee,ec6fc8ba93ee,,uyumlu
+parmak izi S2_te,TTC-3600,006926dd8a88,006926dd8a88,,uyumlu
+indeks ayrıklığı,TTC-3600,True,True,,uyumlu
+bölüm boyutları,TTC-4900,"(3430, 490, 980)","(3430, 490, 980)",,uyumlu
+parmak izi idx_tr,TTC-4900,ce4543355d38,ce4543355d38,,uyumlu
+parmak izi idx_va,TTC-4900,bdfa4b5055a0,bdfa4b5055a0,,uyumlu
+parmak izi idx_te,TTC-4900,26358a4994d7,26358a4994d7,,uyumlu
+parmak izi y_te,TTC-4900,f6541c903fa0,f6541c903fa0,,uyumlu
+parmak izi S1_te,TTC-4900,52d7348418f2,52d7348418f2,,uyumlu
+parmak izi S2_te,TTC-4900,b9d323756497,b9d323756497,,uyumlu
+indeks ayrıklığı,TTC-4900,True,True,,uyumlu
+bölüm boyutları,TRT-11,"(24458, 3494, 6989)","(24458, 3494, 6989)",,uyumlu
+parmak izi idx_tr,TRT-11,ef23d2e7670c,ef23d2e7670c,,uyumlu
+parmak izi idx_va,TRT-11,5ea295162096,5ea295162096,,uyumlu
+parmak izi idx_te,TRT-11,f00173be23bd,f00173be23bd,,uyumlu
+parmak izi y_te,TRT-11,b91e2b4d2313,b91e2b4d2313,,uyumlu
+parmak izi S1_te,TRT-11,37a1e35a6f24,37a1e35a6f24,,uyumlu
+parmak izi S2_te,TRT-11,b1561c0dde16,b1561c0dde16,,uyumlu
+indeks ayrıklığı,TRT-11,True,True,,uyumlu
+S1 birebir test eşleşmesi (test_ortusme.csv),TTC-3600,66,66,,uyumlu
+S0'da künye veya bağlantı kalmadı,TTC-3600,0,0,,uyumlu
+S1 birebir test eşleşmesi (test_ortusme.csv),TTC-4900,122,122,,uyumlu
+S0'da künye veya bağlantı kalmadı,TTC-4900,0,0,,uyumlu
+S1 birebir test eşleşmesi (test_ortusme.csv),TRT-11,468,468,,uyumlu
+S0'da künye veya bağlantı kalmadı,TRT-11,0,0,,uyumlu
+"S1 test makro-F1, kayıtlı aynı seed koşusu",TTC-4900,0.9185,0.929,0.015,uyumlu
+"S1 test makro-F1, kayıtlı aynı seed koşusu",TRT-11,0.7917,0.795,0.015,uyumlu
+"test belgesi, birebir ve yakın eşleşme",TTC-3600,"(66, 26)","(66, 26)",,uyumlu
+"doğrulama belgesi, birebir ve yakın eşleşme",TTC-3600,"(29, 10)","(29, 10)",,uyumlu
+temiz eğitim ve doğrulamada test eşi kalmadı,TTC-3600,0,0,,uyumlu
+"test belgesi, birebir ve yakın eşleşme",TTC-4900,"(122, 42)","(122, 42)",,uyumlu
+"doğrulama belgesi, birebir ve yakın eşleşme",TTC-4900,"(47, 24)","(47, 24)",,uyumlu
+temiz eğitim ve doğrulamada test eşi kalmadı,TTC-4900,0,0,,uyumlu
+"test belgesi, birebir ve yakın eşleşme",TRT-11,"(468, 120)","(468, 120)",,uyumlu
+"doğrulama belgesi, birebir ve yakın eşleşme",TRT-11,"(253, 40)","(253, 40)",,uyumlu
+temiz eğitim ve doğrulamada test eşi kalmadı,TRT-11,0,0,,uyumlu
+klasik temsilci tüm eğitim test makro-F1 (Tablo 13),TTC-3600,0.9443,0.9443,0.0006,uyumlu
+klasik temsilci tüm eğitim test makro-F1 (Tablo 13),TTC-4900,0.9229,0.9229,0.0006,uyumlu
+klasik temsilci tüm eğitim test makro-F1 (Tablo 13),TRT-11,0.7747,0.7747,0.0006,uyumlu
+Transformer türü,TTC-3600,xlm-roberta,xlm-roberta,,uyumlu
+Transformer sınıf sayısı,TTC-3600,6,6,,uyumlu
+Transformer doğrulama makro-F1,TTC-3600,0.975,0.975,0.003,uyumlu
+"dikkat AOPC-C ortalaması (dikkat_belge.csv, S1)",TTC-3600,0.0603,0.0632,0.002,UYUMSUZ
+Transformer türü,TTC-4900,bert,bert,,uyumlu
+Transformer sınıf sayısı,TTC-4900,7,7,,uyumlu
+Transformer doğrulama makro-F1,TTC-4900,0.9386,0.9386,0.003,uyumlu
+"dikkat AOPC-C ortalaması (dikkat_belge.csv, S1)",TTC-4900,0.1348,0.1309,0.002,UYUMSUZ
+Transformer türü,TRT-11,bert,bert,,uyumlu
+Transformer sınıf sayısı,TRT-11,11,11,,uyumlu
+Transformer doğrulama makro-F1,TRT-11,0.7935,0.7938,0.003,uyumlu
+"dikkat AOPC-C ortalaması (dikkat_belge.csv, S1)",TRT-11,0.09,0.0905,0.002,uyumlu
+derin ağ temsilcisi,TTC-3600,Word2Vec+BiGRU[S3-Zeyrek],Word2Vec+BiGRU[S3-Zeyrek],,uyumlu
+derin ağ kayıtlı doğrulama makro-F1,TTC-3600,0.9639,0.9639,0.0005,uyumlu
+doğrulanmış S3 önbelleği bulundu,TTC-3600,True,True,,uyumlu
+derin ağ doğrulama makro-F1 (yeniden),TTC-3600,0.9639,0.9639,0.002,uyumlu
+kayıtların modeli,TTC-3600,Word2Vec+BiGRU[S3-Zeyrek],Word2Vec+BiGRU[S3-Zeyrek],,uyumlu
+kayıt metni = S3 test metninin ilk 256 sözcüğü,TTC-3600,23,23,,uyumlu
+IG AOPC-C ortalaması (Tablo 17),TTC-3600,0.4215,0.4226,0.002,uyumlu
+LIME AOPC-C ortalaması (Tablo 17),TTC-3600,0.3444,0.3399,0.002,UYUMSUZ
+SHAP AOPC-C ortalaması (Tablo 17),TTC-3600,0.3091,0.3129,0.002,UYUMSUZ
+derin ağ temsilcisi,TTC-4900,Word2Vec+CNN[S3-Zeyrek],Word2Vec+CNN[S3-Zeyrek],,uyumlu
+derin ağ kayıtlı doğrulama makro-F1,TTC-4900,0.9164,0.9164,0.0005,uyumlu
+doğrulanmış S3 önbelleği bulundu,TTC-4900,True,True,,uyumlu
+derin ağ doğrulama makro-F1 (yeniden),TTC-4900,0.9164,0.9164,0.002,uyumlu
+kayıtların modeli,TTC-4900,Word2Vec+CNN[S3-Zeyrek],Word2Vec+CNN[S3-Zeyrek],,uyumlu
+kayıt metni = S3 test metninin ilk 256 sözcüğü,TTC-4900,28,28,,uyumlu
+IG AOPC-C ortalaması (Tablo 17),TTC-4900,0.3818,0.3924,0.002,UYUMSUZ
+LIME AOPC-C ortalaması (Tablo 17),TTC-4900,0.3771,0.3829,0.002,UYUMSUZ
+SHAP AOPC-C ortalaması (Tablo 17),TTC-4900,0.3109,0.3176,0.002,UYUMSUZ
+derin ağ temsilcisi,TRT-11,FastText+BiGRU[S3-Zeyrek],FastText+BiGRU[S3-Zeyrek],,uyumlu
+derin ağ kayıtlı doğrulama makro-F1,TRT-11,0.7825,0.7825,0.0005,uyumlu
+doğrulanmış S3 önbelleği bulundu,TRT-11,True,True,,uyumlu
+derin ağ doğrulama makro-F1 (yeniden),TRT-11,0.7825,0.7825,0.002,uyumlu
+kayıtların modeli,TRT-11,FastText+BiGRU[S3-Zeyrek],FastText+BiGRU[S3-Zeyrek],,uyumlu
+kayıt metni = S3 test metninin ilk 256 sözcüğü,TRT-11,51,51,,uyumlu
+IG AOPC-C ortalaması (Tablo 17),TRT-11,0.3088,0.309,0.002,uyumlu
+LIME AOPC-C ortalaması (Tablo 17),TRT-11,0.2763,0.2839,0.002,UYUMSUZ
+SHAP AOPC-C ortalaması (Tablo 17),TRT-11,0.2696,0.2691,0.002,uyumlu

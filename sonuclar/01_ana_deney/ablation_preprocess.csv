@@ -1,0 +1,10 @@
+﻿Dataset,Bilesen,Ayar,Macro-F1,Delta_F1_vs_S1,_MUHUR
+TTC-3600,On-isleme,S1-Temel,0.9583,0.0,0e84b021a65f
+TTC-3600,On-isleme,S2-Snowball,0.9515,-0.0068,0e84b021a65f
+TTC-3600,On-isleme,S3-Zeyrek,0.9529,-0.0054,0e84b021a65f
+TTC-4900,On-isleme,S1-Temel,0.9355,0.0,0e84b021a65f
+TTC-4900,On-isleme,S2-Snowball,0.9162,-0.0193,0e84b021a65f
+TTC-4900,On-isleme,S3-Zeyrek,0.916,-0.0195,0e84b021a65f
+TRT-11,On-isleme,S1-Temel,0.7946,0.0,0e84b021a65f
+TRT-11,On-isleme,S2-Snowball,0.7888,-0.0058,0e84b021a65f
+TRT-11,On-isleme,S3-Zeyrek,0.7887,-0.0059,0e84b021a65f

@@ -1,0 +1,35 @@
+{
+ "tarih": "2026-12-07 18:38",
+ "python": "3.13.16",
+ "gpu": "Tesla T4",
+ "test_modu": false,
+ "seeds_A": [
+  42
+ ],
+ "berturk": "dbmdz/bert-base-turkish-cased",
+ "max_len": 512,
+ "head_token": 128,
+ "epoch": 12,
+ "patience": 3,
+ "batch": 32,
+ "lr": 2e-05,
+ "weight_decay": 0.01,
+ "warmup": 0.1,
+ "tr_lime": 600,
+ "tr_shap": 500,
+ "ig_adim": 64,
+ "oranlar": [
+  0.05,
+  0.1,
+  0.2,
+  0.5
+ ],
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.0",
+ "sklearn": "1.6.1",
+ "shap": "0.54.1",
+ "lime": "?",
+ "scipy": "1.16.3",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3"
+}

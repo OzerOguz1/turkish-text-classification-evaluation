@@ -1,0 +1,31 @@
+﻿Dataset,Bilesen,Ayar,Macro-F1,Delta_F1_vs_S1,On-isleme,Accuracy,Val_F1,Delta_F1_vs_Tam,Sure(dk),_MUHUR
+TTC-3600,On-isleme,S1-Temel,0.9583,0.0,,,,,,0e84b021a65f
+TTC-3600,On-isleme,S2-Snowball,0.9515,-0.0068,,,,,,0e84b021a65f
+TTC-3600,On-isleme,S3-Zeyrek,0.9529,-0.0054,,,,,,0e84b021a65f
+TTC-4900,On-isleme,S1-Temel,0.9355,0.0,,,,,,0e84b021a65f
+TTC-4900,On-isleme,S2-Snowball,0.9162,-0.0193,,,,,,0e84b021a65f
+TTC-4900,On-isleme,S3-Zeyrek,0.916,-0.0195,,,,,,0e84b021a65f
+TRT-11,On-isleme,S1-Temel,0.7946,0.0,,,,,,0e84b021a65f
+TRT-11,On-isleme,S2-Snowball,0.7888,-0.0058,,,,,,0e84b021a65f
+TRT-11,On-isleme,S3-Zeyrek,0.7887,-0.0059,,,,,,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Tam (referans),0.9573,,S1-Temel,0.9569,0.9639,0.0,1.4,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Baglam 256,0.9582,,S1-Temel,0.9583,0.9612,0.0009,1.1,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Isinma yok,0.9557,,S1-Temel,0.9556,0.9722,-0.0016,1.8,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Agirlik-azaltma yok,0.9527,,S1-Temel,0.9528,0.9722,-0.0046,2.1,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Yuksek LR (5e-5),0.9586,,S1-Temel,0.9583,0.9666,0.0013,1.4,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Dusuk LR (1e-5),0.957,,S1-Temel,0.9569,0.9723,-0.0003,2.3,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Tam (referans),0.9407,,S1-Temel,0.9408,0.9347,0.0,2.9,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Baglam 256,0.9397,,S1-Temel,0.9398,0.943,-0.0011,1.7,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Isinma yok,0.9244,,S1-Temel,0.9255,0.9407,-0.0163,1.8,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Agirlik-azaltma yok,0.9373,,S1-Temel,0.9378,0.9366,-0.0034,3.5,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Yuksek LR (5e-5),0.9282,,S1-Temel,0.9286,0.9402,-0.0125,3.5,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Dusuk LR (1e-5),0.9331,,S1-Temel,0.9337,0.9385,-0.0077,3.5,0e84b021a65f
+TRT-11,Egitim-tasarimi,Tam (referans),0.7946,,S1-Temel,0.7955,0.7878,0.0,9.8,0e84b021a65f
+TRT-11,Egitim-tasarimi,Baglam 256,0.7886,,S1-Temel,0.7911,0.7837,-0.006,6.3,0e84b021a65f
+TRT-11,Egitim-tasarimi,Isinma yok,0.7911,,S1-Temel,0.7928,0.7887,-0.0035,9.8,0e84b021a65f
+TRT-11,Egitim-tasarimi,Agirlik-azaltma yok,0.7929,,S1-Temel,0.7938,0.7912,-0.0017,13.0,0e84b021a65f
+TRT-11,Egitim-tasarimi,Yuksek LR (5e-5),0.7959,,S1-Temel,0.7974,0.7959,0.0013,9.8,0e84b021a65f
+TRT-11,Egitim-tasarimi,Dusuk LR (1e-5),0.7942,,S1-Temel,0.7964,0.7899,-0.0004,13.0,0e84b021a65f
+TTC-3600,Egitim-tasarimi,Baglam 128,0.9446,,S1-Temel,0.9444,0.9639,-0.0127,1.2,0e84b021a65f
+TTC-4900,Egitim-tasarimi,Baglam 128,0.9281,,S1-Temel,0.9286,0.9365,-0.0126,1.8,0e84b021a65f
+TRT-11,Egitim-tasarimi,Baglam 128,0.7739,,S1-Temel,0.7759,0.7811,-0.0207,6.4,0e84b021a65f

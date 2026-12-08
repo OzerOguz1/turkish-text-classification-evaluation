@@ -1,0 +1,4 @@
+model,test_macroF1
+LogReg 30k (max_iter 2000),0.7747
+LogReg 15k (max_iter 5000),0.7765
+uyusma,0.9755

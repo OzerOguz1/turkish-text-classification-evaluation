@@ -1,0 +1,10 @@
+﻿Dataset,Aile,Model,Macro_F1,CI95_alt,CI95_ust,Genislik,_MUHUR
+TTC-3600,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9443,0.9267,0.9596,0.0329,0e84b021a65f
+TTC-3600,Derin Ağ,Derin: Word2Vec+BiGRU[S3-Zeyrek],0.9433,0.9254,0.9596,0.0342,0e84b021a65f
+TTC-3600,Transformer,Transformer: XLM-RoBERTa[S1-Temel],0.9486,0.9304,0.9635,0.0331,0e84b021a65f
+TTC-4900,Klasik ML,Klasik: LinSVC[S2-Snowball],0.9229,0.9051,0.939,0.0338,0e84b021a65f
+TTC-4900,Derin Ağ,Derin: Word2Vec+CNN[S3-Zeyrek],0.9104,0.8926,0.9275,0.035,0e84b021a65f
+TTC-4900,Transformer,Transformer: BERTurk[S1-Temel],0.9355,0.9191,0.9504,0.0313,0e84b021a65f
+TRT-11,Klasik ML,Klasik: LogReg[S1-Temel],0.7747,0.7651,0.784,0.0189,0e84b021a65f
+TRT-11,Derin Ağ,Derin: FastText+BiGRU[S3-Zeyrek],0.7718,0.7624,0.7809,0.0185,0e84b021a65f
+TRT-11,Transformer,Transformer: BERTurk[S1-Temel],0.7946,0.785,0.8032,0.0183,0e84b021a65f

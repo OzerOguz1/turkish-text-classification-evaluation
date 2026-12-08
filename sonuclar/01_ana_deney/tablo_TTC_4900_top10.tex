@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{TTC-4900 veri setinde en iyi 10 sonuç (Makro-F1'e göre sıralı). Tüm modeller özdeş tabakalı bölünme (tohum=42, \%70/\%10/\%20) üzerinde eğitilmiş ve değerlendirilmiştir.}
+\label{tab:ttc_4900_top10}
+\begin{tabular}{clllrrr}
+\toprule
+\# & Model & Aile & Ön işleme & Makro-F1 & Doğruluk & Fark (Tr$-$Te) \\
+\midrule
+1 & BERTurk & Transformer & S1-Temel & 0.9355 & 0.9357 & +0.0634 \\
+2 & BERTurk-CLS(ince ayar)+LinSVC & Hibrit (BERT+SVC) & S1-Temel & 0.9326 & 0.9327 & +0.0674 \\
+3 & ELECTRA-TR & Transformer & S1-Temel & 0.9274 & 0.9276 & +0.0714 \\
+4 & LinSVC & Klasik ML & S1-Temel & 0.9252 & 0.9255 & +0.0739 \\
+5 & ELECTRA-TR & Transformer & S2-Snowball & 0.9244 & 0.9245 & +0.0721 \\
+6 & LinSVC & Klasik ML & S2-Snowball & 0.9229 & 0.9235 & +0.0765 \\
+7 & FastText+BiGRU & Derin Ağ & S3-Zeyrek & 0.9217 & 0.9214 & +0.0690 \\
+8 & LinSVC & Klasik ML & S3-Zeyrek & 0.9208 & 0.9214 & +0.0787 \\
+9 & BERTurk & Transformer & S2-Snowball & 0.9162 & 0.9163 & +0.0366 \\
+10 & BERTurk & Transformer & S3-Zeyrek & 0.9160 & 0.9163 & +0.0782 \\
+\bottomrule
+\end{tabular}
+\end{table}
