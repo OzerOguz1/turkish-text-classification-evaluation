@@ -23,7 +23,7 @@ kod/
   03_coklu_seed.ipynb       BERTurk ön işleme karşılaştırması, üç random seed
   denetim/                  bölünme, örtüşme ve açıklama denetimlerinin betikleri
 sonuclar/                   doküman düzeyindeki sonuç dosyaları (ayrıntılar: sonuclar/README.md)
-sekiller/                   makaledeki Şekil 1–5 (dosya adları makaledeki numaralarla aynıdır)
+sekiller/                   makaledeki Şekil 2–5 (dosya adları makaledeki numaralarla aynıdır)
 bolunme/                    bölünme indeksleri ve parmak izleri
 requirements.txt
 LICENSE
