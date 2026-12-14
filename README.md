@@ -23,7 +23,7 @@ kod/
   03_coklu_seed.ipynb       BERTurk ön işleme karşılaştırması, üç random seed
   denetim/                  bölünme, örtüşme ve açıklama denetimlerinin betikleri
 sonuclar/                   doküman düzeyindeki sonuç dosyaları (ayrıntılar: sonuclar/README.md)
-sekiller/                   makaledeki Şekil 1, 2, 3, 5 ve 6
+sekiller/                   makaledeki Şekil 1–5 (dosya adları makaledeki numaralarla aynıdır)
 bolunme/                    bölünme indeksleri ve parmak izleri
 requirements.txt
 LICENSE
@@ -64,13 +64,15 @@ python temiz_bolum_aile_farki.py  # aynı bölümlerde BERTurk ile geleneksel te
 python trt11_etiket_cakismasi.py  # TRT-11 etiket çakışmaları ve karışıklık sayımları
 python aciklama_modeli_uyumu.py   # açıklama modelleri ile ana modellerin uyumu
 python aopc_klasik.py             # geleneksel modellerde LIME ve SHAP için AOPC-C ve AOPC-S
+python lime_duyarlilik.py         # LIME'ın puanladığı kelime sayısına göre duyarlılık (Bölüm 8.1)
+python esik_duyarlilik.py         # yakın eşleşme eşiğine ve dizi uzunluğuna duyarlılık (Bölüm 7.3)
 python klasik_aopc_s_ozet.py      # AOPC-S özetleri ve Wilcoxon testleri
 ```
 
 | Betik | İşlev |
 | --- | --- |
-| `prep_cells.py` | Durak kelime listesi, temel temizleme ve Snowball ile gövdeleme (ana defterin ön işleme hücreleri) |
-| `build_splits.py` | Tabakalı 70/10/20 bölünme, S1 ve S2 metinleri, parmak izi denetimi |
+| `prep_cells.py` | Stopwords listesi, temel temizleme ve Snowball ile gövdeleme (ana defterin ön işleme hücreleri) |
+| `build_splits.py` | Katmanlı 70/10/20 bölünme, S1 ve S2 metinleri, parmak izi denetimi |
 | `ortusme.py` | Birebir ve yakın eşleşme araması (beş kelimelik diziler, Jaccard ≥ 0,85) |
 
 Deneylerde kullanılan başlıca sürümler: Python 3.13, PyTorch 2.13–2.14, Transformers 5.13–5.24, scikit-learn 1.6–1.7, SHAP 0.52–0.54, XGBoost 3.4. Koşulara ait sürüm kayıtları `sonuclar/05_ek_deneyler/ortam.json` ve `sonuclar/06_coklu_seed/E_ortam.json` dosyalarındadır.
@@ -79,24 +81,27 @@ Deneylerde kullanılan başlıca sürümler: Python 3.13, PyTorch 2.13–2.14, T
 
 | Makale | Sonuç dosyaları | Kod |
 | --- | --- | --- |
-| Tablo 6, 7, 8, 9 ve Şekil 2, 3 (ana tarama) | `sonuclar/01_ana_deney/` (`TEST_*.csv`, `SONUC_TABLOSU_TUM.csv`) | `01_ana_deney.ipynb` |
+| Tablo 6, 7, 8 ve Şekil 2, 3 (ana tarama) | `sonuclar/01_ana_deney/` (`TEST_*.csv`, `SONUC_TABLOSU_TUM.csv`) | `01_ana_deney.ipynb` |
 | Bölüm 4.1 (öznitelik seçimi) | `sonuclar/01_ana_deney/fs_*.csv` | `01_ana_deney.ipynb` |
-| Tablo 10 (a) ve Şekil 4 (üç random seed) | `sonuclar/06_coklu_seed/` | `03_coklu_seed.ipynb` |
-| Tablo 10 (b) (eğitim tasarımı ablasyonu) | `sonuclar/01_ana_deney/ablation_*.csv` | `01_ana_deney.ipynb` |
-| Tablo 11 (BERTurk uyarlama yöntemleri) | `sonuclar/01_ana_deney/TEST_bert_emb_svc.csv`, `TEST_bert_ft_emb_svc.csv` | `01_ana_deney.ipynb` |
-| Tablo 12 (token ve kırpma) | `sonuclar/01_ana_deney/transformer_kirpma_raporu.csv`, `sonuclar/02_aciklama_analizleri/belirtec_parcalanma.csv` | `01_ana_deney.ipynb` |
-| Tablo 13 (çapraz doğrulama ve sıralar) | `sonuclar/01_ana_deney/cv_*.csv`, `seed_*.csv`, `friedman_ranks_*.csv` | `01_ana_deney.ipynb` |
-| Tablo 14 (tekrarlı eğitim) | `sonuclar/03_dokuman_duzeyi/temsilci_bes_tekrar.csv`, `temsilci_orneklem_ss.csv`, `sonuclar/01_ana_deney/seed_gpu_*.csv`, `bootstrap_ci.csv` | `01_ana_deney.ipynb` |
-| Tablo 15 (aileler arası karşılaştırma) | `sonuclar/03_dokuman_duzeyi/mcnemar.csv`, `eslestirilmis_farklar.csv`, `siniflandirma.csv`, `test_ortusme.csv`, `sonuclar/01_ana_deney/cross_family_mcnemar.csv` | `01_ana_deney.ipynb` (tahminler), `denetim/ortusme.py` (eşleşme araması) |
+| Tablo 9 (a) (üç random seed) | `sonuclar/06_coklu_seed/` | `03_coklu_seed.ipynb` |
+| Tablo 9 (b) (eğitim tasarımı ablasyonu) | `sonuclar/01_ana_deney/ablation_*.csv` | `01_ana_deney.ipynb` |
+| Tablo 10 (BERTurk uyarlama yöntemleri) | `sonuclar/01_ana_deney/TEST_bert_emb_svc.csv`, `TEST_bert_ft_emb_svc.csv` | `01_ana_deney.ipynb` |
+| Tablo 11 (token ve kırpma) | `sonuclar/01_ana_deney/transformer_kirpma_raporu.csv`, `sonuclar/02_aciklama_analizleri/belirtec_parcalanma.csv` | `01_ana_deney.ipynb` |
+| Tablo 12 (çapraz doğrulama ve sıralar) | `sonuclar/01_ana_deney/cv_*.csv`, `seed_*.csv`, `friedman_ranks_*.csv` | `01_ana_deney.ipynb` |
+| Tablo 13 (tekrarlı eğitim) | `sonuclar/03_dokuman_duzeyi/temsilci_bes_tekrar.csv`, `temsilci_orneklem_ss.csv`, `sonuclar/01_ana_deney/seed_gpu_*.csv`, `bootstrap_ci.csv` | `01_ana_deney.ipynb` |
+| Tablo 14 (aileler arası karşılaştırma) | `sonuclar/03_dokuman_duzeyi/mcnemar.csv`, `eslestirilmis_farklar.csv`, `siniflandirma.csv`, `test_ortusme.csv`, `sonuclar/01_ana_deney/cross_family_mcnemar.csv` | `01_ana_deney.ipynb` (tahminler), `denetim/ortusme.py` (eşleşme araması) |
 | Bölüm 6.1 (S0 girdisi, tek seed) | `sonuclar/05_ek_deneyler/A_*.csv` | `02_ek_deneyler.ipynb` |
-| Bölüm 7.3 (yeniden eğitim) | `sonuclar/05_ek_deneyler/D_*.csv`, `sonuclar/04_ortusme_ve_etiket_denetimleri/egitim_dogrulama_ortusme.csv`, `sonuclar/07_temiz_bolum_ve_konum/temiz_bolum_aile_farki.csv` | `02_ek_deneyler.ipynb`, `denetim/` |
+| Tablo 15 ve Bölüm 7.3 (eşleşme denetimi, eşik duyarlılığı ve yeniden eğitim) | `sonuclar/05_ek_deneyler/D_*.csv`, `sonuclar/04_ortusme_ve_etiket_denetimleri/egitim_dogrulama_ortusme.csv`, `sonuclar/07_temiz_bolum_ve_konum/temiz_bolum_aile_farki.csv`, `sonuclar/04_ortusme_ve_etiket_denetimleri/ortusme_esik_duyarliligi.csv` | `02_ek_deneyler.ipynb`, `denetim/` |
 | Tablo 16 (doğrulama ve test sıralamaları) | `sonuclar/01_ana_deney/SONUC_secim_yanliligi.csv` | `01_ana_deney.ipynb` |
 | Tablo 17 ve Bölüm 7.5 (çıkarım maliyeti) | `sonuclar/03_dokuman_duzeyi/m3_*.csv`, `kaynak_olcumleri.csv`, `sonuclar/04_ortusme_ve_etiket_denetimleri/trt11_ilk200_uzunluk.csv` | kayıtlı ölçümler |
 | Tablo 18 (açıklama güveni) | `sonuclar/03_dokuman_duzeyi/klasik_xai_102_*.csv`, `gercek_hedef_*.csv`, `ortak_hedef_*.csv`, `sonuclar/04_ortusme_ve_etiket_denetimleri/klasik_102_aopc_*.csv`, `sonuclar/05_ek_deneyler/B_*.csv`, `C_*.csv` | `02_ek_deneyler.ipynb`, `denetim/aopc_klasik.py`, `denetim/klasik_aopc_s_ozet.py` |
-| Tablo 19 (dikkat, girdi biçimi ve sıralama sayısı) | `sonuclar/03_dokuman_duzeyi/dikkat_*.csv` | kayıtlı hesaplar |
-| Bölüm 2.5 (açıklama modellerinin uyumu, konum sayıları) | `sonuclar/04_ortusme_ve_etiket_denetimleri/*_15k_30k_uyum.csv`, `sonuclar/07_temiz_bolum_ve_konum/aciklama_102_token_sayisi.csv` | `denetim/aciklama_modeli_uyumu.py`, `denetim/temiz_bolum_aile_farki.py` |
-| Şekil 5 (çapraz vaka) | `sonuclar/02_aciklama_analizleri/` | `01_ana_deney.ipynb` |
-| Tablo 20, 21, Şekil 6 ve Bölüm 9 (hata analizi) | `sonuclar/04_ortusme_ve_etiket_denetimleri/trt11_*.csv` | `denetim/trt11_etiket_cakismasi.py` |
+| Tablo 19 (doküman düzeyindeki sonuçlar ve LIME duyarlılığı) | `sonuclar/04_ortusme_ve_etiket_denetimleri/klasik_102_aopc_c_s.csv`, `klasik_102_lime_*.csv` | `denetim/aopc_klasik.py`, `denetim/lime_duyarlilik.py` |
+| Tablo 20 (dikkat, girdi biçimi ve sıralama sayısı) | `sonuclar/03_dokuman_duzeyi/dikkat_*.csv` | kayıtlı hesaplar |
+| Bölüm 2.5 (açıklama modellerinin uyumu, token sayıları) | `sonuclar/04_ortusme_ve_etiket_denetimleri/*_15k_30k_uyum.csv`, `sonuclar/07_temiz_bolum_ve_konum/aciklama_102_token_sayisi.csv` | `denetim/aciklama_modeli_uyumu.py`, `denetim/temiz_bolum_aile_farki.py` |
+| Şekil 4 (çapraz vaka) | `sonuclar/02_aciklama_analizleri/` | `01_ana_deney.ipynb` |
+| Tablo 21, 22, Şekil 5 ve Bölüm 9 (hata analizi) | `sonuclar/04_ortusme_ve_etiket_denetimleri/trt11_*.csv` | `denetim/trt11_etiket_cakismasi.py` |
+
+Makalede ön eğitimli fastText kullanan ağlar kelime gömme tabanlı sinir ağları ailesi içinde sayılmıştır. `SONUC_secim_yanliligi.csv` dosyasındaki iki "Derin Ağ" satırı birlikte değerlendirildiğinde Tablo 16'daki 12 grup elde edilir.
 
 ## Notlar
 
